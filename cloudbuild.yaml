@@ -1,3 +1,5 @@
+# GCB CI for gcpstorage. Triggers gcpstorage-pr and gcpstorage-main.
+
 steps:
   - id: CI
     name: 'golang:1.27-trixie'
