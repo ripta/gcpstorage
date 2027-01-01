@@ -7,3 +7,6 @@ steps:
       - '-c'
       - 'go test ./...'
 
+options:
+  # The trigger's service account cannot write to the default logs bucket.
+  logging: CLOUD_LOGGING_ONLY
