@@ -1,11 +1,12 @@
-steps:
+# GCB CI for gcpstorage. Triggers gcpstorage-pr and gcpstorage-main.
 
-  - id: Test
-    name: 'golang'
-    entrypoint: '/bin/bash'
-    args:
-      - '-c'
-      - 'go test ./...'
+steps:
+  - id: CI
+    name: 'golang:1.27-trixie'
+    entrypoint: 'make'
+    args: ['ci']
+
+timeout: 900s
 
 options:
   # The trigger's service account cannot write to the default logs bucket.
